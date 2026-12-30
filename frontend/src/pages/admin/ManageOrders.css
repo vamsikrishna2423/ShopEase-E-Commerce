@@ -1,0 +1,157 @@
+
+/* MANAGE ORDERS PAGE */
+
+.manage-orders-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 45px 5%;
+  font-family: Arial, sans-serif;
+  color: #172554;
+  background: #f8fafc;
+  min-height: 80vh;
+  box-sizing: border-box;
+}
+
+.manage-orders-page h1 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #172554;
+  margin-bottom: 12px;
+}
+
+.manage-orders-page > p {
+  color: #475569;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+/* ORDER CARDS */
+
+.admin-order-item {
+  background: white;
+  padding: 28px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+  transition: 0.3s;
+}
+
+.admin-order-item:hover {
+  box-shadow: 0 6px 15px rgba(37, 99, 235, 0.12);
+}
+
+.admin-order-item h2 {
+  color: #172554;
+  font-size: 23px;
+  margin-top: 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.admin-order-item h3 {
+  color: #172554;
+  font-size: 18px;
+  margin-top: 25px;
+}
+
+.admin-order-item p {
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 8px 0;
+}
+
+/* ORDERED PRODUCTS */
+
+.admin-order-item ul {
+  background: #eff6ff;
+  padding: 18px 18px 18px 38px;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+
+.admin-order-item li {
+  color: #334155;
+  padding: 6px 0;
+  line-height: 1.6;
+}
+
+/* STATUS CONTROL */
+
+.admin-order-item label {
+  display: block;
+  color: #172554;
+  font-weight: 700;
+  margin-top: 22px;
+  margin-bottom: 10px;
+}
+
+.admin-order-item select {
+  width: 100%;
+  max-width: 300px;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+  color: #334155;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+}
+
+.admin-order-item select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.admin-order-item select:disabled {
+  background: #f1f5f9;
+  cursor: not-allowed;
+}
+
+/* PAYMENT AND STATUS COLORS */
+
+.admin-order-item p {
+  overflow-wrap: anywhere;
+}
+
+.admin-order-item p strong {
+  color: #172554;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .manage-orders-page {
+    padding: 35px 5%;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .manage-orders-page {
+    padding: 30px 5%;
+  }
+
+  .manage-orders-page h1 {
+    font-size: 27px;
+  }
+
+  .admin-order-item {
+    padding: 20px;
+  }
+
+  .admin-order-item h2 {
+    font-size: 20px;
+  }
+
+  .admin-order-item h3 {
+    font-size: 17px;
+  }
+
+  .admin-order-item select {
+    max-width: 100%;
+  }
+}

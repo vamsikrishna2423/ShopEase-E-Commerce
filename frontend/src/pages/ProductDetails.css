@@ -1,0 +1,149 @@
+
+.product-details-page {
+  min-height: 80vh;
+  padding: 70px 8%;
+  background-color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-details-card {
+  width: 100%;
+  max-width: 1050px;
+  display: flex;
+  align-items: center;
+  gap: 55px;
+  padding: 45px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+.product-details-image {
+  flex: 1;
+  min-height: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 150px;
+  background-color: #f1f5f9;
+  border-radius: 12px;
+}
+
+.product-details-info {
+  flex: 1;
+}
+
+.product-category {
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.product-details-info h1 {
+  color: #172554;
+  font-size: 34px;
+  margin-bottom: 18px;
+}
+
+.details-price {
+  color: #2563eb;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.details-description {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.details-stock {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.add-to-cart-btn {
+  display: block;
+  width: 100%;
+  max-width: 250px;
+  padding: 14px 20px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-to-cart-btn:hover:not(:disabled) {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.add-to-cart-btn:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.cart-message {
+  margin-top: 18px;
+  color: #15803d;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.product-details-message {
+  min-height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #334155;
+  font-size: 18px;
+}
+
+/* Tablet and Mobile */
+@media (max-width: 768px) {
+  .product-details-page {
+    padding: 35px 5%;
+  }
+
+  .product-details-card {
+    flex-direction: column;
+    gap: 30px;
+    padding: 25px;
+  }
+
+  .product-details-image {
+    width: 100%;
+    min-height: 250px;
+    font-size: 110px;
+  }
+
+  .product-details-info {
+    width: 100%;
+  }
+
+  .product-details-info h1 {
+    font-size: 27px;
+  }
+
+  .details-price {
+    font-size: 25px;
+  }
+
+  .add-to-cart-btn {
+    max-width: 100%;
+  }
+}

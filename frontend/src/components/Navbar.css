@@ -1,0 +1,141 @@
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 7%;
+  background: #ffffff;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  gap: 25px;
+}
+
+/* Logo */
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  color: #2563eb;
+  text-decoration: none;
+  letter-spacing: -1px;
+  white-space: nowrap;
+}
+
+.logo:hover {
+  color: #1d4ed8;
+}
+
+/* Navigation links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #334155;
+  font-size: 15px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+.nav-links a:hover {
+  color: #2563eb;
+}
+
+/* Authentication buttons */
+.nav-auth {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-auth a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login-btn {
+  color: #2563eb;
+  padding: 10px 18px;
+  border: 1px solid #2563eb;
+  border-radius: 7px;
+  transition: all 0.2s ease;
+}
+
+.login-btn:hover {
+  background: #eff6ff;
+}
+
+.register-btn {
+  background: #2563eb;
+  color: white !important;
+  padding: 11px 19px;
+  border-radius: 7px;
+  transition: background 0.2s ease;
+}
+
+.register-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Logout button */
+.logout-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.logout-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 15px 4%;
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+  .navbar {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .logo {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .nav-auth {
+    justify-content: center;
+  }
+}

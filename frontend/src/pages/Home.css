@@ -1,0 +1,140 @@
+
+/* Hero Section */
+.hero {
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 65px 9%;
+  background: linear-gradient(120deg, #eff6ff, #dbeafe);
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 580px;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  font-weight: 800;
+  color: #172554;
+  margin-bottom: 22px;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  color: #475569;
+  line-height: 1.8;
+  margin-bottom: 32px;
+}
+
+.shop-btn {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.shop-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(37, 99, 235, 0.25);
+}
+
+/* Hero Illustration */
+.hero-image {
+  font-size: 175px;
+  padding: 35px;
+  background: rgba(255, 255, 255, 0.45);
+  border-radius: 50%;
+}
+
+/* Featured Products */
+.featured-products {
+  padding: 65px 5%;
+  text-align: center;
+  background: #f8fafc;
+}
+
+.featured-products h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 40px;
+  color: #172554;
+}
+
+/* Four Products Side by Side */
+.products-container {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 25px;
+  width: 100%;
+  align-items: stretch;
+}
+
+.products-container .product-card {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .hero {
+    padding: 55px 6%;
+  }
+
+  .hero-content h1 {
+    font-size: 42px;
+  }
+
+  .hero-image {
+    font-size: 130px;
+  }
+
+  .products-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 35px;
+    padding: 55px 7%;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  .hero-image {
+    font-size: 100px;
+    padding: 25px;
+  }
+
+  .featured-products {
+    padding: 45px 5%;
+  }
+
+  .featured-products h2 {
+    font-size: 27px;
+  }
+
+  .products-container {
+    grid-template-columns: 1fr !important;
+  }
+}
